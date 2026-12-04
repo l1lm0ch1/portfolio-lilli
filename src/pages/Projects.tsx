@@ -198,6 +198,19 @@ const projectsData: ProjectCard[] = [
         color: 'from-teal-400 to-blue-500',
         tags: ['Serious Game', 'Unity', 'C#', 'Mental Health'],
     },
+    {
+        id: 'souled-out-1.png',
+        page: 'souled-out',
+        title: 'Souled Out',
+        category: 'Game',
+        description: {
+            de: 'Game Jam Spiel mit dem Thema "Small Sacrifices"',
+            en: 'Game jam game with the theme "Small Sacrifices"'
+        },
+        year: '2026',
+        color: 'from-teal-400 to-blue-500',
+        tags: ['Game Jam', 'Unity', 'C#', 'Liar\'s Dice'],
+    },
 ];
 
 const EAGER_IMAGE_COUNT = 3;

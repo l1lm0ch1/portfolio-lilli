@@ -339,6 +339,30 @@ const projectsData = {
             'images/letters-to-myself-4.png',
         ],
     },
+    'souled-out': {
+        title: 'Souled Out',
+        category: 'Game Development',
+        year: '2026',
+        color: 'from-teal-400 to-blue-500',
+        role: 'Lead Programmer',
+        links: { itch: 'https://l1lm0ch1.itch.io/souled-out' },
+        description: {
+            de: 'Ein nicht so ernstes Spiel über Lügen, Betrügen und Täuschung — denn manchmal muss man einfach Liar\'s Dice mit dem Teufel spielen.',
+            en: 'A not so serious game about lying, cheating, and bluffing — because sometimes you just have to play Liar\'s Dice with the devil.',
+        },
+        longDescription: {
+            de: 'Souled out ist ein nicht so ernstes Spiel über Lügen, Betrügen und Täuschung, denn manchmal muss man einfach Liar\'s Dice mit dem Teufel spielen. Das Spiel kombiniert Strategie und Täuschung auf einzigartige Weise, wobei die Spieler den Teufel überlisten müssen, während sie gleichzeitig ihre eigenen Ressourcen verwalten. Als eine von zwei Programmierern war ich für die Implementierung der Kernmechaniken des Teufels, die reibungslose Funktionalität und die Erstellung einer ansprechenden Benutzeroberfläche verantwortlich, die das Gesamterlebnis verbessert.',
+            en: 'Souled Out is a not-so-serious game about lying, cheating, and bluffing, because sometimes you just have to play Liar\'s Dice with the devil. The game features a unique blend of strategy and deception, where players must outwit the Devil while managing their own resources. As one of two programmers, I was responsible for implementing the devil\'s core mechanics, ensuring smooth functionality, and creating an engaging user interface that enhances the overall experience.',
+        },
+        tags: ['Game Jam', 'Unity', 'C#', 'Liar\'s Dice'],
+        tech: ['Unity 6', 'C#'],
+        images: [
+            'images/souled-out-1.png',
+            'images/souled-out-2.png',
+            'images/souled-out-3.png',
+            'images/souled-out-4.png',
+        ],
+    },
 };
 
 export default function ProjectDetail() {
