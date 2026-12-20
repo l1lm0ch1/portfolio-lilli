@@ -6,6 +6,7 @@ import Inventory from './pages/Inventory';
 import ProjectDetail from './pages/ProjectDetails';
 import Hobbies from './pages/Hobbies';
 import Contact from './pages/Contact';
+import Impressum from './pages/Impressum';
 import NotFound from './pages/NotFound';
 
 const legacyPaths = ['/about', '/journey', '/projects', '/inventory'];
@@ -22,6 +23,7 @@ export default function App() {
                         <Route path="/projects/:id" element={<ProjectDetail />} />
                         <Route path="/hobbies" element={<Hobbies />} />
                         <Route path="/contact" element={<Contact />} />
+                        <Route path="/impressum" element={<Impressum />} />
                         {legacyPaths.map(path => (
                             <Route key={path} path={path} element={<Navigate to="/" replace />} />
                         ))}

@@ -63,6 +63,20 @@ function LanguageToggle() {
     );
 }
 
+function LegalLink({ active }: { active: boolean }) {
+    const { t } = useTranslation();
+
+    return (
+        <Link
+            to="/impressum"
+            aria-current={active ? 'page' : undefined}
+            className={`font-display text-[12px] tracking-wide transition-colors ${active ? 'text-gold' : 'text-parchment-muted hover:text-parchment'}`}
+        >
+            {t('nav.legal')}
+        </Link>
+    );
+}
+
 export default function Navbar() {
     const { t } = useTranslation();
     const { pathname } = useLocation();
@@ -75,7 +89,8 @@ export default function Navbar() {
                         <span className="font-serif text-[23px] font-bold lg:text-[32px]">Lilli Ölsinger</span>
                         <span className="hidden text-[13px] text-parchment-muted lg:inline">aka Mochi</span>
                     </Link>
-                    <div className="lg:hidden">
+                    <div className="flex items-center gap-3.5 lg:hidden">
+                        <LegalLink active={pathname === '/impressum'} />
                         <LanguageToggle />
                     </div>
                 </div>
@@ -98,7 +113,8 @@ export default function Navbar() {
                                 <span className="font-display text-[10px] text-parchment-muted lg:text-[11px] lg:tracking-wide">{t(stat.label)}</span>
                             </span>
                         ))}
-                        <div className="hidden lg:ml-2 lg:block">
+                        <div className="hidden lg:ml-2 lg:flex lg:items-center lg:gap-[18px]">
+                            <LegalLink active={pathname === '/impressum'} />
                             <LanguageToggle />
                         </div>
                     </div>

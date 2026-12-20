@@ -114,3 +114,12 @@ export interface ContactInfo {
     openTo: Localized;
     channels: ContactChannel[];
 }
+
+export interface LegalInfo {
+    name: string;
+    place: Localized;
+    email: string;
+    direction: Localized;
+    hosting: Localized;
+    hostingPolicy: string;
+}
