@@ -74,4 +74,19 @@ export interface Character {
     conditions: CharacterTrait[];
     resistances: CharacterTrait[];
     features: Localized[];
+    gear: {
+        left: GearItem[];
+        right: GearItem[];
+    };
+    weapons: {
+        main: string;
+        ranged: string;
+    };
+}
+
+export interface GearItem {
+    id: string;
+    short: string;
+    name: string;
+    rarity: 'common' | 'uncommon' | 'rare' | 'very-rare' | 'legendary';
 }

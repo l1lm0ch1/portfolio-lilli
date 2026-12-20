@@ -119,5 +119,75 @@
             "de": "Remote-erprobt: Litauen",
             "en": "Remote-tested: Lithuania"
         }
-    ]
+    ],
+    "gear": {
+        "left": [
+            {
+                "id": "unity",
+                "short": "UN",
+                "name": "Unity",
+                "rarity": "very-rare"
+            },
+            {
+                "id": "unreal",
+                "short": "UE5",
+                "name": "Unreal Engine 5",
+                "rarity": "very-rare"
+            },
+            {
+                "id": "blender",
+                "short": "BL",
+                "name": "Blender",
+                "rarity": "uncommon"
+            },
+            {
+                "id": "maya",
+                "short": "MA",
+                "name": "Autodesk Maya",
+                "rarity": "uncommon"
+            },
+            {
+                "id": "construct",
+                "short": "C3",
+                "name": "Construct 3",
+                "rarity": "common"
+            }
+        ],
+        "right": [
+            {
+                "id": "csharp",
+                "short": "C#",
+                "name": "C#",
+                "rarity": "rare"
+            },
+            {
+                "id": "python",
+                "short": "PY",
+                "name": "Python",
+                "rarity": "rare"
+            },
+            {
+                "id": "arduino",
+                "short": "ARD",
+                "name": "Arduino",
+                "rarity": "legendary"
+            },
+            {
+                "id": "git",
+                "short": "GIT",
+                "name": "Git",
+                "rarity": "common"
+            },
+            {
+                "id": "vhdl",
+                "short": "VHD",
+                "name": "VHDL",
+                "rarity": "common"
+            }
+        ]
+    },
+    "weapons": {
+        "main": "Unity · C#",
+        "ranged": "Unreal · Blueprints"
+    }
 }
