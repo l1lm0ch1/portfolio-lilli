@@ -46,12 +46,17 @@ export interface Journey {
     work: JourneyEntry[];
 }
 
+export type QuestKind = 'active' | 'seasonal' | 'side';
+
 export interface Hobby {
     id: string;
-    icon: string;
+    quest: QuestKind;
     name: Localized;
-    desc: Localized;
+    place: Localized;
     details: Localized;
+    goals: { text: Localized; done: boolean }[];
+    reward: Localized;
+    gameDev: Localized;
 }
 
 export interface Attribute {

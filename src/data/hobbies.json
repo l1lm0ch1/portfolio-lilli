@@ -1,82 +1,202 @@
 [
     {
-        "id": "snowboarding",
-        "icon": "🏂",
-        "name": {
-            "de": "Snowboarden",
-            "en": "Snowboarding"
-        },
-        "desc": {
-            "de": "Meine Leidenschaft in den Bergen",
-            "en": "My passion in the mountains"
-        },
-        "details": {
-            "de": "Wenn der Winter kommt, bin ich am liebsten auf der Piste. Snowboarden gibt mir die perfekte Balance zwischen Adrenalin und Entspannung. Die österreichischen Alpen bieten die perfekte Kulisse für dieses Hobby.",
-            "en": "When winter comes, I love being on the slopes. Snowboarding gives me the perfect balance between adrenaline and relaxation. The Austrian Alps provide the perfect backdrop for this hobby."
-        }
-    },
-    {
-        "id": "baking",
-        "icon": "🍰",
-        "name": {
-            "de": "Backen",
-            "en": "Baking"
-        },
-        "desc": {
-            "de": "Kreativ in der Küche",
-            "en": "Creative in the kitchen"
-        },
-        "details": {
-            "de": "Backen ist für mich wie Game Development - es braucht Präzision, Kreativität und Geduld. Ich liebe es, neue Rezepte auszuprobieren und meine Freunde mit selbstgemachten Kuchen zu überraschen.",
-            "en": "Baking is like game development to me - it requires precision, creativity, and patience. I love trying new recipes and surprising my friends with homemade cakes."
-        }
-    },
-    {
-        "id": "reading",
-        "icon": "📚",
-        "name": {
-            "de": "Lesen",
-            "en": "Reading"
-        },
-        "desc": {
-            "de": "In andere Welten eintauchen",
-            "en": "Diving into other worlds"
-        },
-        "details": {
-            "de": "Bücher sind für mich Inspiration und Entspannung zugleich. Besonders Fantasy und Sci-Fi Romane faszinieren mich, da sie oft die Basis für großartige Game-Welten bilden.",
-            "en": "Books are both inspiration and relaxation for me. I'm particularly fascinated by fantasy and sci-fi novels, as they often form the basis for great game worlds."
-        }
-    },
-    {
-        "id": "drawing",
-        "icon": "🎨",
-        "name": {
-            "de": "Zeichnen",
-            "en": "Drawing"
-        },
-        "desc": {
-            "de": "Ideen visualisieren",
-            "en": "Visualizing ideas"
-        },
-        "details": {
-            "de": "Zeichnen hilft mir, Ideen für Games zu visualisieren. Ob Character Designs, Concept Art oder einfach nur Skizzen - es ist ein wichtiger Teil meines kreativen Prozesses.",
-            "en": "Drawing helps me visualize ideas for games. Whether character designs, concept art, or just sketches - it's an important part of my creative process."
-        }
-    },
-    {
         "id": "gaming",
-        "icon": "🎮",
+        "quest": "active",
         "name": {
             "de": "Gaming",
             "en": "Gaming"
         },
-        "desc": {
-            "de": "Inspiration und Spaß",
-            "en": "Inspiration and fun"
+        "place": {
+            "de": "Überall, wo ein Bildschirm ist",
+            "en": "Anywhere with a screen"
         },
         "details": {
             "de": "Gaming ist nicht nur mein Hobby, sondern auch meine größte Inspirationsquelle. Ich analysiere Game Design, Mechaniken und Narrative, um selbst bessere Games zu entwickeln.",
             "en": "Gaming is not only my hobby but also my greatest source of inspiration. I analyze game design, mechanics, and narratives to develop better games myself."
+        },
+        "goals": [
+            {
+                "text": {
+                    "de": "Ein Spiel durchspielen, ohne es zu analysieren",
+                    "en": "Finish a game without analysing it"
+                },
+                "done": false
+            },
+            {
+                "text": {
+                    "de": "Mechaniken mitschreiben, die ich klauen will",
+                    "en": "Note down mechanics worth stealing"
+                },
+                "done": true
+            }
+        ],
+        "reward": {
+            "de": "Inspiration",
+            "en": "Inspiration"
+        },
+        "gameDev": {
+            "de": "Mechaniken und Narrative",
+            "en": "Mechanics and narrative"
+        }
+    },
+    {
+        "id": "reading",
+        "quest": "active",
+        "name": {
+            "de": "Lesen",
+            "en": "Reading"
+        },
+        "place": {
+            "de": "Andere Welten",
+            "en": "Other worlds"
+        },
+        "details": {
+            "de": "Bücher sind für mich Inspiration und Entspannung zugleich. Besonders Fantasy und Sci-Fi Romane faszinieren mich, da sie oft die Basis für großartige Game-Welten bilden.",
+            "en": "Books are both inspiration and relaxation for me. I'm particularly fascinated by fantasy and sci-fi novels, as they often form the basis for great game worlds."
+        },
+        "goals": [
+            {
+                "text": {
+                    "de": "Ein Fantasy-Buch beenden",
+                    "en": "Finish a fantasy book"
+                },
+                "done": true
+            },
+            {
+                "text": {
+                    "de": "Rechtzeitig schlafen gehen",
+                    "en": "Go to bed on time"
+                },
+                "done": false
+            }
+        ],
+        "reward": {
+            "de": "Ruhe",
+            "en": "Calm"
+        },
+        "gameDev": {
+            "de": "Worldbuilding",
+            "en": "Worldbuilding"
+        }
+    },
+    {
+        "id": "drawing",
+        "quest": "active",
+        "name": {
+            "de": "Zeichnen",
+            "en": "Drawing"
+        },
+        "place": {
+            "de": "Skizzenbuch",
+            "en": "Sketchbook"
+        },
+        "details": {
+            "de": "Zeichnen hilft mir, Ideen für Games zu visualisieren. Ob Character Designs, Concept Art oder einfach nur Skizzen - es ist ein wichtiger Teil meines kreativen Prozesses.",
+            "en": "Drawing helps me visualize ideas for games. Whether character designs, concept art, or just sketches - it's an important part of my creative process."
+        },
+        "goals": [
+            {
+                "text": {
+                    "de": "Eine Idee auf Papier bringen",
+                    "en": "Get an idea on paper"
+                },
+                "done": true
+            },
+            {
+                "text": {
+                    "de": "Hände zeichnen können",
+                    "en": "Learn to draw hands"
+                },
+                "done": false
+            }
+        ],
+        "reward": {
+            "de": "Klarheit",
+            "en": "Clarity"
+        },
+        "gameDev": {
+            "de": "Concept Art",
+            "en": "Concept art"
+        }
+    },
+    {
+        "id": "snowboarding",
+        "quest": "seasonal",
+        "name": {
+            "de": "Snowboarden",
+            "en": "Snowboarding"
+        },
+        "place": {
+            "de": "Österreichische Alpen",
+            "en": "Austrian Alps"
+        },
+        "details": {
+            "de": "Wenn der Winter kommt, bin ich am liebsten auf der Piste. Snowboarden gibt mir die perfekte Balance zwischen Adrenalin und Entspannung. Die österreichischen Alpen bieten die perfekte Kulisse für dieses Hobby.",
+            "en": "When winter comes, I love being on the slopes. Snowboarding gives me the perfect balance between adrenaline and relaxation. The Austrian Alps provide the perfect backdrop for this hobby."
+        },
+        "goals": [
+            {
+                "text": {
+                    "de": "Als Erste am Lift sein",
+                    "en": "First one at the lift"
+                },
+                "done": false
+            },
+            {
+                "text": {
+                    "de": "Den Tag ohne Sturz beenden",
+                    "en": "End the day without falling"
+                },
+                "done": false
+            }
+        ],
+        "reward": {
+            "de": "Adrenalin",
+            "en": "Adrenaline"
+        },
+        "gameDev": {
+            "de": "Kopf frei",
+            "en": "A clear head"
+        }
+    },
+    {
+        "id": "baking",
+        "quest": "side",
+        "name": {
+            "de": "Backen",
+            "en": "Baking"
+        },
+        "place": {
+            "de": "Die eigene Küche",
+            "en": "My own kitchen"
+        },
+        "details": {
+            "de": "Backen ist für mich wie Game Development - es braucht Präzision, Kreativität und Geduld. Ich liebe es, neue Rezepte auszuprobieren und meine Freunde mit selbstgemachten Kuchen zu überraschen.",
+            "en": "Baking is like game development to me - it requires precision, creativity, and patience. I love trying new recipes and surprising my friends with homemade cakes."
+        },
+        "goals": [
+            {
+                "text": {
+                    "de": "Ein neues Rezept ausprobieren",
+                    "en": "Try a new recipe"
+                },
+                "done": true
+            },
+            {
+                "text": {
+                    "de": "Freunde überraschen",
+                    "en": "Surprise friends"
+                },
+                "done": true
+            }
+        ],
+        "reward": {
+            "de": "Kuchen",
+            "en": "Cake"
+        },
+        "gameDev": {
+            "de": "Geduld und Präzision",
+            "en": "Patience and precision"
         }
     }
 ]
