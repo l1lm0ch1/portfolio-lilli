@@ -1,8 +1,9 @@
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Github, Calendar, Tag } from 'lucide-react';
 import { useTranslation } from '../i18n/translations';
 import projectsData from '../data/projects.json';
 import type { Project } from '../data/types';
+import NotFound from './NotFound';
 
 const projects = projectsData as Project[];
 
@@ -13,7 +14,7 @@ export default function ProjectDetail() {
     const project = projects.find(p => p.id === id);
 
     if (!project) {
-        return <Navigate to="/projects" replace />;
+        return <NotFound />;
     }
 
     return (

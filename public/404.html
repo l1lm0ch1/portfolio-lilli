@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<title>Lilli Ölsinger | Game Developer Portfolio</title>
+<script>
+    var base = '/portfolio-lilli/';
+    var path = window.location.pathname;
+    var route = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\//, '');
+    window.location.replace(base + '#/' + route + window.location.search);
+</script>
+</head>
+<body></body>
+</html>
