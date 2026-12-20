@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, ReactNode } from "react";
+import { createContext, useContext, useState, type ReactNode } from "react";
 
 export type Language = "de" | "en";
 
@@ -10,6 +10,12 @@ export const translations = {
         'nav.journey': 'Werdegang',
         'nav.hobbies': 'Hobbies',
         'nav.contact': 'Kontakt',
+        'nav.inventory': 'Inventar',
+        'nav.main': 'Hauptmenü',
+        'nav.language': 'Sprache',
+        'stats.projects': 'Projekte',
+        'stats.internships': 'Praktika',
+        'stats.degrees': 'Abschlüsse',
         'hero.greeting': 'Hallo, ich bin',
         'hero.title': 'Game Developer & Medientechnikerin',
         'hero.subtitle': 'Multipurpose Tool',
@@ -62,6 +68,12 @@ export const translations = {
         'nav.journey': 'Journey',
         'nav.hobbies': 'Hobbies',
         'nav.contact': 'Contact',
+        'nav.inventory': 'Inventory',
+        'nav.main': 'Main menu',
+        'nav.language': 'Language',
+        'stats.projects': 'Projects',
+        'stats.internships': 'Internships',
+        'stats.degrees': 'Degrees',
         'hero.greeting': 'Hi, I\'m',
         'hero.title': 'Game Developer & Media Designer',
         'hero.subtitle': 'Multipurpose Tool',

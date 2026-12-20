@@ -1,136 +1,109 @@
-import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
-import { useTranslation } from '../i18n/translations';
+import { useTranslation, type Language } from '../i18n/translations';
+import Medallion from './ui/Medallion';
+import projects from '../data/projects.json';
+import journey from '../data/journey.json';
+import { isOngoing } from '../data/profile';
 
-export default function Navbar() {
-    const [isOpen, setIsOpen] = useState(false);
-    const [scrolled, setScrolled] = useState(false);
+const icons = {
+    inventory: (
+        <>
+            <path d="M6 8h12l-1 12H7L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+        </>
+    ),
+    hobbies: (
+        <>
+            <path d="M12 2 21 7v10l-9 5-9-5V7l9-5Z" />
+            <path d="M12 2v6M3 7l9 1 9-1M12 8l-5 9h10l-5-9Z" />
+        </>
+    ),
+    contact: (
+        <>
+            <path d="M7 4h11a2 2 0 0 1 0 4H7" />
+            <path d="M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8" />
+            <path d="M9 12h6M9 15h4" />
+        </>
+    ),
+};
+
+const navItems = [
+    { to: '/', label: 'nav.inventory', icon: icons.inventory, match: (path: string) => path === '/' || path.startsWith('/projects') },
+    { to: '/hobbies', label: 'nav.hobbies', icon: icons.hobbies, match: (path: string) => path.startsWith('/hobbies') },
+    { to: '/contact', label: 'nav.contact', icon: icons.contact, match: (path: string) => path.startsWith('/contact') },
+];
+
+const stats = [
+    { label: 'stats.projects', value: projects.length },
+    { label: 'stats.internships', value: journey.work.filter(entry => /intern/i.test(entry.title)).length },
+    { label: 'stats.degrees', value: journey.education.filter(entry => 'thesis' in entry && !isOngoing(entry.end)).length },
+];
+
+const languages: Language[] = ['de', 'en'];
+
+function LanguageToggle() {
     const { language, setLanguage, t } = useTranslation();
-    const location = useLocation();
-
-    useEffect(() => {
-        const handleScroll = () => setScrolled(window.scrollY > 50);
-        window.addEventListener('scroll', handleScroll);
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, []);
-
-    useEffect(() => {
-        setIsOpen(false);
-    }, [location]);
-
-    const navItems = [
-        { path: '/', key: 'home' },
-        { path: '/about', key: 'about' },
-        { path: '/projects', key: 'projects' },
-        { path: '/journey', key: 'journey' },
-        { path: '/hobbies', key: 'hobbies' },
-        { path: '/contact', key: 'contact' },
-    ];
 
     return (
-        <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-            scrolled ? 'bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-800/50' : 'bg-transparent'
-        }`}>
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex items-center justify-between h-20">
-                    <Link to="/" className="flex-shrink-0">
-            <span className="text-2xl font-bold bg-gradient-to-r from-red-500 to-pink-500 bg-clip-text text-transparent hover:scale-110 transition-transform inline-block">
-              LÖ
-            </span>
+        <div role="group" aria-label={t('nav.language')} className="flex rounded-full border border-bronze p-[3px]">
+            {languages.map(lang => (
+                <button
+                    key={lang}
+                    type="button"
+                    onClick={() => setLanguage(lang)}
+                    aria-pressed={language === lang}
+                    className={`h-[34px] min-w-[44px] rounded-full font-display text-[13px] transition-colors ${
+                        language === lang ? 'bg-gold-bg text-parchment' : 'text-parchment-muted hover:text-parchment'
+                    }`}
+                >
+                    {lang}
+                </button>
+            ))}
+        </div>
+    );
+}
+
+export default function Navbar() {
+    const { t } = useTranslation();
+    const { pathname } = useLocation();
+
+    return (
+        <header className="sticky top-0 z-50 border-b border-bronze bg-night">
+            <div className="mx-auto flex max-w-[1440px] flex-col gap-2.5 px-4 py-3 lg:flex-row lg:items-center lg:gap-6 lg:px-8">
+                <div className="flex items-center justify-between lg:flex-1">
+                    <Link to="/" className="flex items-baseline gap-3.5 text-parchment hover:text-parchment">
+                        <span className="font-serif text-[23px] font-bold lg:text-[32px]">Lilli Ölsinger</span>
+                        <span className="hidden text-[13px] text-parchment-muted lg:inline">aka Mochi</span>
                     </Link>
-
-                    <div className="hidden md:block">
-                        <div className="ml-10 flex items-center space-x-8">
-                            {navItems.map((item) => (
-                                <Link
-                                    key={item.path}
-                                    to={item.path}
-                                    className={`transition-all duration-300 relative group ${
-                                        location.pathname === item.path
-                                            ? 'text-red-400'
-                                            : 'text-zinc-300 hover:text-red-400'
-                                    }`}
-                                >
-                                    {t(`nav.${item.key}`)}
-                                    <span className={`absolute -bottom-1 left-0 h-0.5 bg-red-500 transition-all duration-300 ${
-                                        location.pathname === item.path ? 'w-full' : 'w-0 group-hover:w-full'
-                                    }`}></span>
-                                </Link>
-                            ))}
-                            <div className="flex items-center space-x-2 ml-4">
-                                <button
-                                    onClick={() => setLanguage('de')}
-                                    className={`px-3 py-1.5 rounded-lg transition-all duration-300 ${
-                                        language === 'de'
-                                            ? 'bg-red-500 text-white shadow-lg shadow-red-500/50'
-                                            : 'text-zinc-400 hover:text-white hover:bg-zinc-800'
-                                    }`}
-                                >
-                                    DE
-                                </button>
-                                <button
-                                    onClick={() => setLanguage('en')}
-                                    className={`px-3 py-1.5 rounded-lg transition-all duration-300 ${
-                                        language === 'en'
-                                            ? 'bg-red-500 text-white shadow-lg shadow-red-500/50'
-                                            : 'text-zinc-400 hover:text-white hover:bg-zinc-800'
-                                    }`}
-                                >
-                                    EN
-                                </button>
-                            </div>
-                        </div>
+                    <div className="lg:hidden">
+                        <LanguageToggle />
                     </div>
+                </div>
 
-                    <div className="md:hidden">
-                        <button
-                            onClick={() => setIsOpen(!isOpen)}
-                            className="text-zinc-300 hover:text-white transition-colors"
-                        >
-                            {isOpen ? <X size={28} /> : <Menu size={28} />}
-                        </button>
+                <div className="flex items-center justify-between lg:contents">
+                    <nav aria-label={t('nav.main')} className="flex gap-0.5 lg:gap-2.5">
+                        {navItems.map(item => (
+                            <Medallion key={item.to} to={item.to} label={t(item.label)} active={item.match(pathname)}>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                                    {item.icon}
+                                </svg>
+                            </Medallion>
+                        ))}
+                    </nav>
+
+                    <div className="flex items-center gap-2 lg:flex-1 lg:justify-end lg:gap-[18px]">
+                        {stats.map(stat => (
+                            <span key={stat.label} className="flex flex-col items-center lg:flex-row lg:items-baseline lg:gap-1.5">
+                                <span className="font-serif text-[19px] leading-tight text-parchment lg:text-[22px]">{stat.value}</span>
+                                <span className="font-display text-[10px] text-parchment-muted lg:text-[11px] lg:tracking-wide">{t(stat.label)}</span>
+                            </span>
+                        ))}
+                        <div className="hidden lg:ml-2 lg:block">
+                            <LanguageToggle />
+                        </div>
                     </div>
                 </div>
             </div>
-
-            {isOpen && (
-                <div className="md:hidden bg-zinc-900/95 backdrop-blur-lg border-t border-zinc-800 animate-fadeIn">
-                    <div className="px-4 pt-2 pb-4 space-y-2">
-                        {navItems.map((item) => (
-                            <Link
-                                key={item.path}
-                                to={item.path}
-                                className={`block px-4 py-3 rounded-lg transition-all ${
-                                    location.pathname === item.path
-                                        ? 'text-red-400 bg-zinc-800/50'
-                                        : 'text-zinc-300 hover:text-red-400 hover:bg-zinc-800/50'
-                                }`}
-                            >
-                                {t(`nav.${item.key}`)}
-                            </Link>
-                        ))}
-                        <div className="flex space-x-2 px-4 pt-2">
-                            <button
-                                onClick={() => setLanguage('de')}
-                                className={`flex-1 px-4 py-2 rounded-lg transition-all ${
-                                    language === 'de' ? 'bg-red-500 text-white' : 'bg-zinc-800 text-zinc-400'
-                                }`}
-                            >
-                                DE
-                            </button>
-                            <button
-                                onClick={() => setLanguage('en')}
-                                className={`flex-1 px-4 py-2 rounded-lg transition-all ${
-                                    language === 'en' ? 'bg-red-500 text-white' : 'bg-zinc-800 text-zinc-400'
-                                }`}
-                            >
-                                EN
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            )}
-        </nav>
+        </header>
     );
 }
