@@ -52,3 +52,26 @@ export interface Hobby {
     desc: Localized;
     details: Localized;
 }
+
+export interface Attribute {
+    id: string;
+    label: Localized;
+    value: number;
+    highlight?: boolean;
+}
+
+export interface CharacterTrait {
+    id: string;
+    icon: 'leaf' | 'star' | 'merge' | 'spark';
+    rarity: 'uncommon' | 'rare' | 'very-rare' | 'legendary';
+    text: Localized;
+}
+
+export interface Character {
+    subclass: Localized;
+    class: Localized;
+    attributes: Attribute[];
+    conditions: CharacterTrait[];
+    resistances: CharacterTrait[];
+    features: Localized[];
+}

@@ -1,0 +1,123 @@
+{
+    "subclass": {
+        "de": "Code & Interactive Systems",
+        "en": "Code & Interactive Systems"
+    },
+    "class": {
+        "de": "Masterstudentin",
+        "en": "Master's Student"
+    },
+    "attributes": [
+        {
+            "id": "code",
+            "label": {
+                "de": "Code",
+                "en": "Code"
+            },
+            "value": 17
+        },
+        {
+            "id": "3d",
+            "label": {
+                "de": "3D",
+                "en": "3D"
+            },
+            "value": 15
+        },
+        {
+            "id": "design",
+            "label": {
+                "de": "Dsgn",
+                "en": "Dsgn"
+            },
+            "value": 14
+        },
+        {
+            "id": "vr",
+            "label": {
+                "de": "VR",
+                "en": "VR"
+            },
+            "value": 18
+        },
+        {
+            "id": "electronics",
+            "label": {
+                "de": "Elek",
+                "en": "Elec"
+            },
+            "value": 12
+        },
+        {
+            "id": "coffee",
+            "label": {
+                "de": "Kaffee",
+                "en": "Coffee"
+            },
+            "value": 20,
+            "highlight": true
+        }
+    ],
+    "conditions": [
+        {
+            "id": "studying",
+            "icon": "leaf",
+            "rarity": "very-rare",
+            "text": {
+                "de": "Studiert: Code & Interactive Systems",
+                "en": "Studying: Code & Interactive Systems"
+            }
+        },
+        {
+            "id": "bachelor",
+            "icon": "star",
+            "rarity": "legendary",
+            "text": {
+                "de": "Bachelor überlebt",
+                "en": "Survived the bachelor's"
+            }
+        }
+    ],
+    "resistances": [
+        {
+            "id": "merge-conflicts",
+            "icon": "merge",
+            "rarity": "rare",
+            "text": {
+                "de": "Merge-Konflikte",
+                "en": "Merge conflicts"
+            }
+        },
+        {
+            "id": "scope-creep",
+            "icon": "spark",
+            "rarity": "uncommon",
+            "text": {
+                "de": "Scope Creep (teilweise)",
+                "en": "Scope creep (partial)"
+            }
+        }
+    ],
+    "features": [
+        {
+            "de": "Darkmode-Sicht",
+            "en": "Darkmode vision"
+        },
+        {
+            "de": "HTL-Erbe: Elektronik",
+            "en": "HTL heritage: electronics"
+        },
+        {
+            "de": "Hat einmal einen Haptikhandschuh gebaut",
+            "en": "Built a haptic glove once"
+        },
+        {
+            "de": "Zweisprachig: Deutsch, Englisch",
+            "en": "Bilingual: German, English"
+        },
+        {
+            "de": "Remote-erprobt: Litauen",
+            "en": "Remote-tested: Lithuania"
+        }
+    ]
+}
