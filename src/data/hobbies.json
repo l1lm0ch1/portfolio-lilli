@@ -1,0 +1,82 @@
+[
+    {
+        "id": "snowboarding",
+        "icon": "🏂",
+        "name": {
+            "de": "Snowboarden",
+            "en": "Snowboarding"
+        },
+        "desc": {
+            "de": "Meine Leidenschaft in den Bergen",
+            "en": "My passion in the mountains"
+        },
+        "details": {
+            "de": "Wenn der Winter kommt, bin ich am liebsten auf der Piste. Snowboarden gibt mir die perfekte Balance zwischen Adrenalin und Entspannung. Die österreichischen Alpen bieten die perfekte Kulisse für dieses Hobby.",
+            "en": "When winter comes, I love being on the slopes. Snowboarding gives me the perfect balance between adrenaline and relaxation. The Austrian Alps provide the perfect backdrop for this hobby."
+        }
+    },
+    {
+        "id": "baking",
+        "icon": "🍰",
+        "name": {
+            "de": "Backen",
+            "en": "Baking"
+        },
+        "desc": {
+            "de": "Kreativ in der Küche",
+            "en": "Creative in the kitchen"
+        },
+        "details": {
+            "de": "Backen ist für mich wie Game Development - es braucht Präzision, Kreativität und Geduld. Ich liebe es, neue Rezepte auszuprobieren und meine Freunde mit selbstgemachten Kuchen zu überraschen.",
+            "en": "Baking is like game development to me - it requires precision, creativity, and patience. I love trying new recipes and surprising my friends with homemade cakes."
+        }
+    },
+    {
+        "id": "reading",
+        "icon": "📚",
+        "name": {
+            "de": "Lesen",
+            "en": "Reading"
+        },
+        "desc": {
+            "de": "In andere Welten eintauchen",
+            "en": "Diving into other worlds"
+        },
+        "details": {
+            "de": "Bücher sind für mich Inspiration und Entspannung zugleich. Besonders Fantasy und Sci-Fi Romane faszinieren mich, da sie oft die Basis für großartige Game-Welten bilden.",
+            "en": "Books are both inspiration and relaxation for me. I'm particularly fascinated by fantasy and sci-fi novels, as they often form the basis for great game worlds."
+        }
+    },
+    {
+        "id": "drawing",
+        "icon": "🎨",
+        "name": {
+            "de": "Zeichnen",
+            "en": "Drawing"
+        },
+        "desc": {
+            "de": "Ideen visualisieren",
+            "en": "Visualizing ideas"
+        },
+        "details": {
+            "de": "Zeichnen hilft mir, Ideen für Games zu visualisieren. Ob Character Designs, Concept Art oder einfach nur Skizzen - es ist ein wichtiger Teil meines kreativen Prozesses.",
+            "en": "Drawing helps me visualize ideas for games. Whether character designs, concept art, or just sketches - it's an important part of my creative process."
+        }
+    },
+    {
+        "id": "gaming",
+        "icon": "🎮",
+        "name": {
+            "de": "Gaming",
+            "en": "Gaming"
+        },
+        "desc": {
+            "de": "Inspiration und Spaß",
+            "en": "Inspiration and fun"
+        },
+        "details": {
+            "de": "Gaming ist nicht nur mein Hobby, sondern auch meine größte Inspirationsquelle. Ich analysiere Game Design, Mechaniken und Narrative, um selbst bessere Games zu entwickeln.",
+            "en": "Gaming is not only my hobby but also my greatest source of inspiration. I analyze game design, mechanics, and narratives to develop better games myself."
+        }
+    }
+]

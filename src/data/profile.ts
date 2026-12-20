@@ -1,8 +1,9 @@
 import type { Language } from '../i18n/translations';
+import journey from './journey.json';
 
 export const BIRTH_DATE = '2004-08-04';
 
-export const MASTER_START = '2026-09';
+export const MASTER_START = journey.education.find(entry => entry.id === 'fh-salzburg')!.start;
 export const MASTER_SEMESTERS = 4;
 
 const WINTER_SEMESTER_START_MONTH = 9;

@@ -26,3 +26,29 @@ export interface Project {
     links: ProjectLinks;
     badge?: Localized;
 }
+
+export interface JourneyEntry {
+    id: string;
+    title: string;
+    org: string;
+    location: string;
+    start: string;
+    end?: string;
+    recurring?: boolean;
+    description: Localized;
+    thesis?: Localized;
+    tags?: string[];
+}
+
+export interface Journey {
+    education: JourneyEntry[];
+    work: JourneyEntry[];
+}
+
+export interface Hobby {
+    id: string;
+    icon: string;
+    name: Localized;
+    desc: Localized;
+    details: Localized;
+}
