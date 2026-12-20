@@ -6,6 +6,7 @@ import { categoryRarity, rarityStyles } from '../data/rarity';
 import Panel from '../components/ui/Panel';
 import OrnamentHeading from '../components/ui/OrnamentHeading';
 import ItemSlot from '../components/ui/ItemSlot';
+import Gallery from '../components/project/Gallery';
 import NotFound from './NotFound';
 
 const projects = projectsData as Project[];
@@ -69,9 +70,9 @@ export default function ProjectDetail() {
             </nav>
 
             <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,1fr)_450px] lg:items-start">
-                <Panel as="div" className="p-2.5 lg:col-start-1 lg:row-start-1 lg:p-3">
-                    <img src={project.images[0]} alt={project.title} className="aspect-video w-full bg-night-deep object-cover" />
-                </Panel>
+                <div className="lg:col-start-1 lg:row-start-1">
+                    <Gallery key={project.id} images={project.images} title={project.title} />
+                </div>
 
                 <Panel as="aside" borderClassName={style.border} className="flex flex-col gap-3.5 px-5 py-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:px-[30px] lg:py-7">
                     <div className="flex items-center gap-4">
