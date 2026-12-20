@@ -7,30 +7,40 @@ export default {
     theme: {
         extend: {
             colors: {
-                border: "hsl(var(--border))",
-                background: "hsl(var(--background))",
-                foreground: "hsl(var(--foreground))",
+                night: {
+                    DEFAULT: '#0c0a09',
+                    deep: '#110d0b',
+                    panel: '#16110e',
+                    raised: '#1c1510',
+                },
+                bronze: {
+                    DEFAULT: '#4a3a28',
+                    soft: '#2a2018',
+                    bright: '#8a6a3f',
+                },
+                parchment: {
+                    DEFAULT: '#e8dcc4',
+                    muted: '#a8977a',
+                    soft: '#c7a76c',
+                },
+                gold: {
+                    DEFAULT: '#d4af6a',
+                    light: '#ecd29a',
+                    fill: '#b8893d',
+                    bg: '#2a1f12',
+                },
+                arcane: '#24507e',
+                rarity: {
+                    uncommon: '#3cc764',
+                    rare: '#33b4f0',
+                    'very-rare': '#e0399a',
+                    legendary: '#d29d2f',
+                },
             },
-            animation: {
-                'fadeIn': 'fadeIn 0.6s ease-out forwards',
-                'gradient': 'gradient 3s ease infinite',
-                'float': 'float 3s ease-in-out infinite',
-                'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
-            },
-            keyframes: {
-                fadeIn: {
-                    '0%': { opacity: '0', transform: 'translateY(20px)' },
-                    '100%': { opacity: '1', transform: 'translateY(0)' },
-                },
-                gradient: {
-                    '0%': { backgroundPosition: '0% 50%' },
-                    '50%': { backgroundPosition: '100% 50%' },
-                    '100%': { backgroundPosition: '0% 50%' },
-                },
-                float: {
-                    '0%, 100%': { transform: 'translateY(0px)' },
-                    '50%': { transform: 'translateY(-20px)' },
-                },
+            fontFamily: {
+                display: ['"Alegreya SC"', 'serif'],
+                serif: ['Alegreya', 'serif'],
+                sans: ['"Alegreya Sans"', 'sans-serif'],
             },
         },
     },

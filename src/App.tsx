@@ -12,7 +12,6 @@ import Hobbies from './pages/Hobbies';
 import Contact from './pages/Contact';
 import Journey from './pages/Journey';
 import NotFound from './pages/NotFound';
-import './styles/App.css';
 
 export default function App() {
     return (
