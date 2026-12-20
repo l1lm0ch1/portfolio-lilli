@@ -33,11 +33,11 @@ export default function XpBar() {
     const yearLabel = (milestone: (typeof milestones)[number]) => (milestone.current ? t('journey.now') : milestone.year);
 
     return (
-        <section aria-label={t('journey.title')} className="lg:col-span-3">
+        <section aria-label={t('journey.title')} className="xl:col-span-3">
             <button
                 type="button"
                 onClick={() => setOpen(true)}
-                className="group hidden h-[76px] w-full grid-cols-[90px_minmax(0,1fr)_170px] items-start gap-5 px-2 text-left lg:grid"
+                className="group hidden h-[76px] w-full grid-cols-[90px_minmax(0,1fr)_170px] items-start gap-5 px-2 text-left xl:grid"
             >
                 <span className="pt-1 font-display text-[15px] text-parchment">
                     {t('character.level')} {getAge()}
@@ -62,7 +62,7 @@ export default function XpBar() {
                 </span>
             </button>
 
-            <div className="flex flex-col gap-3.5 lg:hidden">
+            <div className="flex flex-col gap-3.5 xl:hidden">
                 <div className="flex items-center gap-2.5">
                     <h2 className="m-0 font-display text-xl font-medium text-parchment">{t('journey.title')}</h2>
                     <span className="text-[13px] text-parchment-muted">

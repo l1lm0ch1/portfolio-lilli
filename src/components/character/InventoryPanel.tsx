@@ -49,7 +49,7 @@ export default function InventoryPanel() {
 
     return (
         <Panel className="flex flex-col gap-3.5 px-4 py-[18px]">
-            <h2 className="m-0 font-display text-xl font-medium text-parchment lg:sr-only">{t('nav.inventory')}</h2>
+            <h2 className="m-0 font-display text-xl font-medium text-parchment xl:sr-only">{t('nav.inventory')}</h2>
 
             <div className="flex items-center gap-3">
                 <SortMenu value={sort} onChange={setSort} />
@@ -70,7 +70,7 @@ export default function InventoryPanel() {
                 </div>
             </div>
 
-            <div className="grid grid-cols-5 gap-2 lg:grid-cols-[repeat(7,60px)] lg:justify-center">
+            <div className="grid grid-cols-5 gap-2 xl:grid-cols-[repeat(7,60px)] xl:justify-center">
                 {visible.map(project => (
                     <ItemSlot
                         key={project.id}
@@ -80,11 +80,11 @@ export default function InventoryPanel() {
                         corner={project.year.slice(2)}
                         selected={project.id === selected.id}
                         onClick={() => setSelectedId(project.id)}
-                        className="aspect-square w-full lg:h-[60px] lg:w-[60px]"
+                        className="aspect-square w-full xl:h-[60px] xl:w-[60px]"
                     />
                 ))}
                 {Array.from({ length: emptySlots }, (_, index) => (
-                    <div key={index} aria-hidden="true" className="hidden h-[60px] w-[60px] border border-bronze-soft bg-night-deep lg:block" />
+                    <div key={index} aria-hidden="true" className="hidden h-[60px] w-[60px] border border-bronze-soft bg-night-deep xl:block" />
                 ))}
             </div>
 

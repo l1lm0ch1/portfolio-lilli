@@ -48,8 +48,8 @@ export default function AttributesPanel() {
     const { language, t } = useTranslation();
 
     return (
-        <Panel className="flex flex-col gap-4 px-6 py-6 lg:px-7">
-            <CharacterIdentity className="hidden lg:flex" />
+        <Panel className="flex flex-col gap-4 px-6 py-6 xl:px-7">
+            <CharacterIdentity className="hidden xl:flex" />
 
             <dl className="m-0 grid grid-cols-6 text-center">
                 {character.attributes.map(attribute => (
