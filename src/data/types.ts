@@ -96,3 +96,21 @@ export interface GearItem {
     name: string;
     rarity: 'common' | 'uncommon' | 'rare' | 'very-rare' | 'legendary';
 }
+
+export interface ContactChannel {
+    id: string;
+    icon: 'mail' | 'briefcase' | 'code' | 'gamepad' | 'chat';
+    name: string;
+    handle: string;
+    href: string;
+    cta: Localized;
+}
+
+export interface ContactInfo {
+    location: string;
+    portrait: string;
+    intro: Localized;
+    status: Localized;
+    openTo: Localized;
+    channels: ContactChannel[];
+}

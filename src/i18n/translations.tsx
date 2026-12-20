@@ -4,7 +4,6 @@ export type Language = "de" | "en";
 
 export const translations = {
     de: {
-        'nav.about': 'Über mich',
         'nav.hobbies': 'Hobbies',
         'nav.contact': 'Kontakt',
         'nav.inventory': 'Inventar',
@@ -21,6 +20,10 @@ export const translations = {
         'character.conditions': 'Zustände',
         'character.resistances': 'Resistenzen',
         'character.features': 'Merkmale',
+        'contact.party': 'Gruppe',
+        'contact.freeSlot': 'Freier Platz',
+        'contact.join': 'Gruppe beitreten',
+        'contact.status': 'Status',
         'hobbies.journal': 'Tagebuch',
         'hobbies.heading': 'Hobbies',
         'hobbies.group.active': 'Aktive Quests',
@@ -73,11 +76,9 @@ export const translations = {
         'category.VR': 'VR',
         'category.3D': '3D',
         'category.Thesis': 'Bachelorarbeit',
-        'contact.title': 'Lass uns connecten!',
-        'contact.subtitle': 'Ich freue mich über neue Kontakte und spannende Projekte',
+        'contact.title': 'Lass uns connecten',
     },
     en: {
-        'nav.about': 'About',
         'nav.hobbies': 'Hobbies',
         'nav.contact': 'Contact',
         'nav.inventory': 'Inventory',
@@ -94,6 +95,10 @@ export const translations = {
         'character.conditions': 'Conditions',
         'character.resistances': 'Resistances',
         'character.features': 'Notable Features',
+        'contact.party': 'Party',
+        'contact.freeSlot': 'Free slot',
+        'contact.join': 'Join the party',
+        'contact.status': 'Status',
         'hobbies.journal': 'Journal',
         'hobbies.heading': 'Hobbies',
         'hobbies.group.active': 'Active Quests',
@@ -146,8 +151,7 @@ export const translations = {
         'category.VR': 'VR',
         'category.3D': '3D',
         'category.Thesis': 'Bachelor Thesis',
-        'contact.title': 'Let\'s Connect!',
-        'contact.subtitle': 'I\'m always open to new contacts and exciting projects',
+        'contact.title': 'Let\'s connect',
     },
 } as const;
 

@@ -1,0 +1,73 @@
+{
+    "location": "Wels, Oberösterreich",
+    "portrait": "images/ProfilePictureSQUARE.png",
+    "intro": {
+        "de": "Kontaktiere mich für Kollaborationen, Projekte oder einfach zum Hallo sagen. Ob Indie Games, VR Experiences oder Serious Games, ich bin offen für neue Möglichkeiten.",
+        "en": "Reach out for collaborations, projects or just to say hi. Whether indie games, VR experiences or serious games, I'm open to new opportunities."
+    },
+    "status": {
+        "de": "Sucht Gefährten",
+        "en": "Looking for companions"
+    },
+    "openTo": {
+        "de": "Projekte · Praktika · Kollaborationen",
+        "en": "Projects · Internships · Collaborations"
+    },
+    "channels": [
+        {
+            "id": "email",
+            "icon": "mail",
+            "name": "E-Mail",
+            "handle": "lilli.oelsinger@gmail.com",
+            "href": "mailto:lilli.oelsinger@gmail.com",
+            "cta": {
+                "de": "Nachricht",
+                "en": "Message"
+            }
+        },
+        {
+            "id": "linkedin",
+            "icon": "briefcase",
+            "name": "LinkedIn",
+            "handle": "Lilli Ölsinger",
+            "href": "https://www.linkedin.com/in/lilli-ölsinger-a07b51242",
+            "cta": {
+                "de": "Vernetzen",
+                "en": "Connect"
+            }
+        },
+        {
+            "id": "github",
+            "icon": "code",
+            "name": "GitHub",
+            "handle": "@l1lm0ch1",
+            "href": "https://github.com/l1lm0ch1",
+            "cta": {
+                "de": "Code ansehen",
+                "en": "View code"
+            }
+        },
+        {
+            "id": "itch",
+            "icon": "gamepad",
+            "name": "itch.io",
+            "handle": "l1lm0ch1.itch.io",
+            "href": "https://l1lm0ch1.itch.io",
+            "cta": {
+                "de": "Spielen",
+                "en": "Play"
+            }
+        },
+        {
+            "id": "discord",
+            "icon": "chat",
+            "name": "Discord",
+            "handle": "l1lm0ch1",
+            "href": "https://discord.com/users/537949377466204172",
+            "cta": {
+                "de": "Anschreiben",
+                "en": "Message"
+            }
+        }
+    ]
+}
