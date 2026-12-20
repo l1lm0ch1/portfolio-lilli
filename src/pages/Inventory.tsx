@@ -2,6 +2,7 @@ import AttributesPanel from '../components/character/AttributesPanel';
 import CharacterIdentity from '../components/character/CharacterIdentity';
 import InventoryPanel from '../components/character/InventoryPanel';
 import CharacterStage from '../components/character/CharacterStage';
+import XpBar from '../components/character/XpBar';
 
 export default function Inventory() {
     return (
@@ -17,6 +18,7 @@ export default function Inventory() {
                 <div className="lg:col-start-3 lg:row-start-1">
                     <InventoryPanel />
                 </div>
+                <XpBar />
             </div>
         </div>
     );

@@ -30,6 +30,7 @@ export interface Project {
 export interface JourneyEntry {
     id: string;
     title: string;
+    short?: string;
     org: string;
     location: string;
     start: string;
